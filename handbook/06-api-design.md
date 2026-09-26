@@ -63,7 +63,7 @@ route print 0.0.0.0
 | `gateway_unreachable` | 配置已应用，但网关 ping 不通 |
 | `failed` | 应用失败 |
 
-当前实现对 `netsh` 失败会返回详细错误并进入回滚；配置保存采用原子替换。详见 `11-code-review-log.md`。
+当前实现对 `netsh` 失败会返回详细错误并进入回滚；配置保存采用原子替换。详见 `10-quality.md`。
 更新检查会先读取 Release 的安装包和 `.sha256` 校验文件，再决定是否允许软件内自动安装。
 
 ## 变更记录

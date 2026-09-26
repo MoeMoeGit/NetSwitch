@@ -20,7 +20,7 @@
 
 ## 敏感信息规则
 
-- 不要把真实 token、password、private key、cookie 或连接串密码写入 `project-log/`。
+- 不要把真实 token、password、private key、cookie 或连接串密码写入 `handbook/`。
 - 本项目当前无第三方密钥；如后续引入自动更新、错误上报等服务，需要新增 `.env.example` 或安全配置说明。
 - `profiles.json` 可能包含用户真实内网 IP、网关和 DNS，提交 issue 或日志时应注意脱敏。
 
@@ -41,7 +41,7 @@ uv run python main.py
 
 - 运行修改网络配置的功能需要管理员权限。
 - 开发时直接运行 `python main.py` 不会自动提权；打包后的 exe 通过 manifest 请求 UAC。
-- `project-log/` 当前被 `.gitignore` 忽略，是本地开发知识库。
+- `handbook/` 当前被 `.gitignore` 忽略，是本地开发知识库。
 
 ## 变更记录
 

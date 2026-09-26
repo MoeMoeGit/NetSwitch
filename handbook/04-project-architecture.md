@@ -53,7 +53,7 @@ NetSwitch/
 │   ├── build.py            # PyInstaller 打包
 │   ├── app.manifest        # UAC requireAdministrator
 │   └── installer.iss       # Inno Setup 模板
-├── project-log/            # 本地开发知识库，当前被 .gitignore 忽略
+├── handbook/            # 本地开发知识库，当前被 .gitignore 忽略
 ├── pyproject.toml          # Python 版本和依赖
 ├── uv.lock                 # uv 锁文件
 └── README.md               # 面向用户的说明文档
@@ -66,7 +66,7 @@ NetSwitch/
 - **选择**：PyQt6。
 - **备选方案**：Tkinter、Tauri、Electron、.NET WinForms/WPF。
 - **原因**：Python 调用系统命令简单，PyQt6 能覆盖托盘、窗口、弹窗和线程需求。
-- **参考**：详见 `12-design-decisions.md`。
+- **参考**：详见 `11-decisions.md`。
 
 ### 决策 2：不保存网卡字段，实时识别当前优先网卡
 

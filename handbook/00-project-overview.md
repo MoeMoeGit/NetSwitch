@@ -59,11 +59,15 @@ NetSwitch 是一个 Windows 11 系统托盘网络配置切换工具，用于在 
 - 不保存网卡字段，不提供网卡绑定或手动选择网卡。
 - 不做全局快捷键监听，快捷键只在主窗口激活时生效。
 - 不动态提权；权限由 `app.manifest` 的 `requireAdministrator` 处理。
-- 不在主 README 暴露内部评审、开发日志和设计取舍；这些内容保存在 `project-log/`。
+- 不在主 README 暴露内部评审、开发日志和设计取舍；这些内容保存在 `handbook/`。
 
 ## 项目约束
 
 - 目标系统为 Windows 10/11，主要面向 Windows 11。
 - 修改网络配置需要管理员权限。
 - 网络命令和状态检测可能受系统语言、PowerShell 输出、VPN / 多网卡 / 虚拟网卡影响。
-- `project-log/` 是本地开发知识库，当前已被 `.gitignore` 忽略。
+- `handbook/` 是本地开发知识库，当前已被 `.gitignore` 忽略。
+
+## 版本依据
+
+运行/打包读取 VERSION（1.6.0），pyproject.toml（1.5.0）尚未同步。此处记录差异，不在文档整理中改版本。

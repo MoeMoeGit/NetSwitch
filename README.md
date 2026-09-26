@@ -172,3 +172,7 @@ NetSwitch/
 ## 许可
 
 Apache License 2.0
+
+## 开发文档
+
+项目规则见 [AGENTS.md](AGENTS.md)，开发导航见 [handbook/README.md](handbook/README.md)。
